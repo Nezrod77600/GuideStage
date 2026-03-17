@@ -120,6 +120,11 @@ h2 {
         margin-bottom: 10px;
         padding-bottom: 5px;
         border-bottom-width: 1px;
+        /* On force une hauteur minimale pour que les 2 titres s'alignent même si l'un est sur 2 lignes */
+        min-height: 3.5rem;
+        display: flex;
+        align-items: flex-end; /* Ou center, mais bottom aligne souvent mieux visuellement avec la ligne */
+        justify-content: center;
     }
     
     .separator {
