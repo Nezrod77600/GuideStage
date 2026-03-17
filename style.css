@@ -1,0 +1,130 @@
+/* Reset et base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000000;
+    color: #FFFF00;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+.interface {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+}
+
+.colonne {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.gauche {
+    border-right: 5px solid #FFFFFF;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #FFFFFF;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    background-color: #000000;
+    z-index: 10;
+}
+
+.separator {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 30px 0 20px 0;
+    text-align: center;
+    border-top: 2px dashed #FFFFFF;
+    padding-top: 20px;
+}
+
+.btn-audio {
+    /* Boutons fixes en hauteur pour régularité - AGRANDIS */
+    min-height: 300px;
+    margin-bottom: 40px;
+    background-color: #333333;
+    color: #FFFF00;
+    border: 6px solid #FFFFFF;
+    border-radius: 20px;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+    line-height: 1.4;
+    width: 100%;
+    
+    /* Centrage du texte */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.btn-audio:hover, .btn-audio:focus {
+    background-color: #FFFF00;
+    color: #000000;
+    outline: none;
+    border-color: #FFFF00;
+    transform: scale(1.02);
+}
+
+.btn-audio:active {
+    background-color: #FFFFFF;
+    color: #000000;
+    transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+    /* Maintien des 2 colonnes même sur mobile pour garder la structure visuelle */
+    .interface {
+        flex-direction: row;
+    }
+    
+    .colonne {
+        padding: 5px; /* Moins de marge pour maximiser l'espace */
+    }
+
+    .gauche {
+        border-right: 3px solid #FFFFFF;
+        border-bottom: none;
+    }
+    
+    .btn-audio {
+        /* Taille de police ajustée */
+        font-size: 1.5rem;
+        /* Hauteur TRES GRANDE sur mobile : on ne voit que 2 boutons à la fois max */
+        min-height: 40vh; 
+        margin-bottom: 40px;
+        padding: 10px;
+        border-width: 4px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+        padding-bottom: 5px;
+        border-bottom-width: 1px;
+    }
+    
+    .separator {
+        font-size: 1rem;
+        margin: 15px 0 10px 0;
+    }
+}
+}
